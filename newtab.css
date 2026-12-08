@@ -1,0 +1,49 @@
+@font-face {
+    font-family: "consolas";
+    src: url("file:///C:/Users/jackd/Documents/Fonts/Consolas/consolas.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+.centerer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px 10px;
+}
+
+.row {
+    flex-direction: row;
+}
+
+.column {
+    flex-direction: column;
+}
+
+a.shortcut {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 80px;
+    padding: 10px;
+    aspect-ratio: 1;
+    font-family: "consolas";
+    font: bold;
+    border-style: solid;
+    border-width: 15px;
+    border-radius: 30px;
+}
+
+a.shortcut:any-link {
+    color: #583c8a;
+    background-color: #240e4d;
+    border-color: #10022b;
+    text-decoration: none;
+}
+
+a.shortcut:hover{
+    color: #7452af;
+    border-color: #160439;
+    text-decoration: underline;
+}
