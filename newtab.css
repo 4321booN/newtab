@@ -5,6 +5,12 @@
     font-style: normal;
 }
 
+:focus-visible {
+    outline-color: #553888;
+    outline-width: 2px;
+    outline-style: solid;
+}
+
 body {
     background-color: black;
 }
@@ -39,7 +45,7 @@ body {
 
 .edit-button {
     position: inherit;
-    background-color: #10022b;
+    background-color: #553888;
     opacity: 30%;
     padding: 0px;
     width: 30;
@@ -71,12 +77,6 @@ input.text {
     border-radius: 5px;
     text-align: center;
     font-family: inherit;
-}
-
-input.text:focus-visible {
-    outline-color: #160439;
-    outline-width: 2px;
-    outline-style: solid;
 }
 
 a.shortcut {
