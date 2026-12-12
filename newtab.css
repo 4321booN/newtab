@@ -16,7 +16,7 @@ body {
     gap: 10px 10px;
 }
 
-.floating {
+.layer {
     position: fixed;
     inset: 0px;
     width: fit-content;
@@ -27,7 +27,6 @@ body {
 
 .center {
     margin: auto;
-    height: 100%;
 }
 
 .row {
@@ -40,7 +39,7 @@ body {
 
 .edit-button {
     position: inherit;
-    background-color: #7452af;
+    background-color: #10022b;
     opacity: 30%;
     padding: 0px;
     width: 30;
@@ -52,7 +51,7 @@ body {
 }
 
 .edit-button:hover {
-    opacity: 90%;
+    opacity: 100%;
 }
 
 .edit-button:active {
@@ -73,17 +72,44 @@ a.shortcut {
     padding: 10px;
     aspect-ratio: 1;
     font-family: "consolas";
-    font: bold;
     border-style: solid;
     border-width: 15px;
     border-radius: 30px;
     color: #7452af;
     background-color: #160439;
     border-color: #10022b;
+    opacity: 80%;
     text-decoration: none;
 }
 
 a.shortcut:hover{
-    opacity: 80%;
+    opacity: 100%;
     text-decoration: underline;
+}
+
+.shortcut-editor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100px;
+    padding: 10px;
+    aspect-ratio: 1;
+    font-family: "consolas";
+    font: bold;
+    border-style: solid;
+    border-width: 5px;
+    border-radius: 30px;
+    color: #7452af;
+    background-color: #0000;
+    border-color: #160439;
+    text-decoration: none;
+}
+
+#edit-container {
+    background-color: #10022b;
+    border-color: #10022b;
+    border-style: solid;
+    border-width: 20px;
+    border-radius: 30px;
 }

@@ -5,7 +5,7 @@
 		<script src = "newtab.js" defer></script>
 	</head>
 	<body>
-		<div id = "shortcut-container", class = "container center column">
+		<div id = "shortcut-container", class = "container layer column center">
 			<div id = "row-0", class = "container row">
 				<a id = "shortcut-0", class = "shortcut", href = "https://mail.google.com">
 					Gmail
@@ -35,8 +35,8 @@
 				</a>
 			</div>
 		</div>
-		<div id = "edit-menu", class = "container floating center">
-			<div id = "edit-container", class = "container center">
+		<div id = "edit-menu", class = "container layer center", style = "visibility: hidden;">
+			<div id = "edit-container", class = "container center column">
 				<div id = "row-0", class = "container row">
 					<div id = "shortcut-edit-0", class = "shortcut-editor">
 
@@ -67,8 +67,8 @@
 				</div>
 			</div>
 		</div>
-		<div id = "edit-button-container", class = "container floating">
-			<button id = "edit-button", class = "edit-button">
+		<div id = "edit-button-container", class = "container layer">
+			<button id = "edit-button", class = "edit-button", aria-label = "Edit Shortcuts">
 				<img src = "edit.png", class = "edit-button-icon" />
 			</button>
 		</div>

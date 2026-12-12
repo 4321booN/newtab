@@ -32,11 +32,34 @@ DEFAULT_COOKIE = [
         "href": "https://github.com/"
     },
 ]
-
-
 const shortcut_container = document.getElementById("shortcut-container")
 const rows = shortcut_container.children
+const edit_button = document.getElementById("edit-button")
+const edit_menu = document.getElementById("edit-menu")
+
 let shortcuts = []
+let loaded_shortcut_info = []
+
+
+function update_shortcuts() {
+    for (const shortcut of shortcuts) {
+        index = shortcuts.indexOf(shortcut)
+        shortcut.textContent = loaded_shortcut_info[index]["name"]
+        shortcut.href = loaded_shortcut_info[index]["href"]
+    }
+}
+
+function toggle_edit_menu_visibility() {
+    console.log(edit_menu.style.visibility == "visible")
+    if (edit_menu.style.visibility == "visible") {
+        edit_menu.style.visibility = "hidden"
+    } else {
+        edit_menu.style.visibility = "visible"
+    }
+}
+
+
+edit_button.addEventListener("click", toggle_edit_menu_visibility)
 
 for (const row of rows) {
     for (const shortcut of row.children) {
@@ -45,13 +68,9 @@ for (const row of rows) {
 }
 
 if (!document.cookie) {
-    document.cookie = JSON.stringify(DEFAULT_COOKIE)
+    loaded_shortcut_info = DEFAULT_COOKIE
+} else {
+    loaded_shortcut_info = JSON.parse(document.cookie)
 }
-
-for (const shortcut of shortcuts) {
-    index = shortcuts.indexOf(shortcut)
-    shortcut.textContent = DEFAULT_COOKIE[index]["name"]
-    shortcut.href = DEFAULT_COOKIE[index]["href"]
-}
-
+update_shortcuts()
 
