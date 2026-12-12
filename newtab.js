@@ -52,7 +52,6 @@ function update_shortcuts() {
     }
     for (const editor of editors) {
         index = editors.indexOf(editor)
-        console.log(editor["name"])
         editor["name"].value = loaded_shortcut_info[index]["name"]
         editor["url"].value = loaded_shortcut_info[index]["href"]
     }
@@ -60,10 +59,10 @@ function update_shortcuts() {
 
 
 function save_shortcuts() {
-    for (const shortcut of shortcuts) {
-        index = shortcuts.indexOf(shortcut)
-        loaded_shortcut_info[index]["name"] = shortcut.textContent
-        loaded_shortcut_info[index]["href"] = shortcut.href
+    for (const editor of editors) {
+        index = editors.indexOf(editor)
+        loaded_shortcut_info[index]["name"] = editor["name"].value
+        loaded_shortcut_info[index]["href"] = editor["url"].value
     }
     document.cookie = JSON.stringify(loaded_shortcut_info)
     console.log(loaded_shortcut_info, document.cookie)
