@@ -66,6 +66,7 @@ function save_shortcuts() {
         loaded_shortcut_info[index]["href"] = shortcut.href
     }
     document.cookie = JSON.stringify(loaded_shortcut_info)
+    console.log(loaded_shortcut_info, document.cookie)
 }
 
 
