@@ -63,6 +63,22 @@ img.edit-button-icon {
     aspect-ratio: 1;
 }
 
+input.text {
+    width: 80;
+    color: #553888;
+    background-color: #0005;
+    border-style: none;
+    border-radius: 5px;
+    text-align: center;
+    font-family: inherit;
+}
+
+input.text:focus-visible {
+    outline-color: #160439;
+    outline-width: 2px;
+    outline-style: solid;
+}
+
 a.shortcut {
     display: flex;
     justify-content: center;
@@ -89,6 +105,8 @@ a.shortcut:hover{
 
 .shortcut-editor {
     display: flex;
+    flex-direction: column;
+    gap: 5px;
     justify-content: center;
     align-items: center;
     text-align: center;
@@ -96,7 +114,6 @@ a.shortcut:hover{
     padding: 10px;
     aspect-ratio: 1;
     font-family: "consolas";
-    font: bold;
     border-style: solid;
     border-width: 5px;
     border-radius: 30px;
