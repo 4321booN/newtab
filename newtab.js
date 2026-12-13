@@ -65,7 +65,6 @@ function save_shortcuts() {
         loaded_shortcut_info[index]["href"] = editor["url"].value
     }
     document.cookie = JSON.stringify(loaded_shortcut_info)
-    console.log(loaded_shortcut_info, document.cookie)
 }
 
 
@@ -95,10 +94,8 @@ for (const row of edit_rows) {
 }
 
 if (!document.cookie) {
-    loaded_shortcut_info = DEFAULT_COOKIE
-    document.cookie = DEFAULT_COOKIE
-} else {
-    loaded_shortcut_info = JSON.parse(document.cookie)
+    document.cookie = JSON.stringify(DEFAULT_COOKIE)
 }
+loaded_shortcut_info = JSON.parse(document.cookie)
 update_shortcuts()
 
