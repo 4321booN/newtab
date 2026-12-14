@@ -69,7 +69,6 @@ function save_shortcuts() {
 
 
 function toggle_edit_menu_visibility() {
-    console.log(edit_menu.style.visibility == "visible")
     if (edit_menu.style.visibility == "visible") {
         edit_menu.style.visibility = "hidden"
         save_shortcuts()
@@ -93,6 +92,8 @@ for (const row of edit_rows) {
     }
 }
 
+console.log(!document.cookie)
+console.log(document.cookie)
 if (!document.cookie) {
     document.cookie = JSON.stringify(DEFAULT_COOKIE)
 }
