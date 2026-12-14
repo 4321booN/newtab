@@ -95,6 +95,6 @@ for (const row of edit_rows) {
 if (!document.cookie) {
     localStorage.setItem("shortcuts", JSON.stringify(DEFAULT_COOKIE))
 }
-loaded_shortcut_info = localStorage.getItem("shortcuts")
+loaded_shortcut_info = JSON.parse(localStorage.getItem("shortcuts"))
 update_shortcuts()
 
