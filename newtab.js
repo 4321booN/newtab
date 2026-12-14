@@ -64,7 +64,7 @@ function save_shortcuts() {
         loaded_shortcut_info[index]["name"] = editor["name"].value
         loaded_shortcut_info[index]["href"] = editor["url"].value
     }
-    document.cookie = JSON.stringify(loaded_shortcut_info) + "; max-age: 3154000000"
+    localStorage.setItem("shortcuts", JSON.stringify(loaded_shortcut_info))
 }
 
 
@@ -93,8 +93,8 @@ for (const row of edit_rows) {
 }
 
 if (!document.cookie) {
-    document.cookie = JSON.stringify(DEFAULT_COOKIE) + "; max-age: 3154000000"
+    localStorage.setItem("shortcuts", JSON.stringify(DEFAULT_COOKIE))
 }
-loaded_shortcut_info = JSON.parse(document.cookie)
+loaded_shortcut_info = localStorage.getItem("shortcuts")
 update_shortcuts()
 
