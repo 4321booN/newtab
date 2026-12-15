@@ -92,7 +92,7 @@ for (const row of edit_rows) {
     }
 }
 
-if (!document.cookie) {
+if (!localStorage.getItem("shortcuts")) {
     localStorage.setItem("shortcuts", JSON.stringify(DEFAULT_COOKIE))
 }
 loaded_shortcut_info = JSON.parse(localStorage.getItem("shortcuts"))
